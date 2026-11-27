@@ -35,7 +35,7 @@ upstream files. If one conflicts, re-apply the few lines described here.
 | `renderer/src/web/overlay/OverlayWindow.vue` | feed each game-log line to the addon trackers (each in try/catch) |
 | `renderer/src/web/settings/SettingsWindow.vue` | add the addon settings tab |
 | `renderer/src/main.ts` (PoE 1) | UI language independent from the game language |
-| `main/src/host-files/GameLogWatcher.ts` (PoE 2) | newest `Client.txt` when several installs exist; lines go to every client |
+| `main/src/host-files/GameLogWatcher.ts` (PoE 2) | newest `Client.txt` when several installs exist |
 | `main/src/server.ts`, `renderer/vite.config.mts` (PoE 1) | `/campaign` route and dev proxy |
 | `main/electron-builder.yml` (PoE 2) | own app id/name, updater points at the fork |
 | `renderer/eslint.config.mjs` (PoE 1) | ignore the core folder (it uses Prettier style) |
