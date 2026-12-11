@@ -55,3 +55,8 @@ Cloning a fork: `git clone --recurse-submodules <fork>` (or `git submodule updat
   the PoE 2 fork (`renderer/specs/web/addon.test.ts`) fail first.
 - **`AppConfig()` / `@/web/Config`**: the core imports it from the host (see `src/access.ts`).
 - **Area data** (PoE 2): rebuild with `node tools/build-poe2-areas.mjs` after a game patch.
+
+## Releasing
+
+Both apps ship together in [Super PoE Tools](https://github.com/faustobdls/super-poe-tools).
+After pushing a fork, update its commit in `apps.json` there and push a new `v*` tag.
